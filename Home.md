@@ -1,5 +1,7 @@
 Welcome to the ParallelFileSearching wiki!
 
+Moved from http://parallelfilesearch.codeplex.com/
+
 Name of project is "Parallel File Searching"
 
 This project search the file in given directory in parallel way. It showed the best performance on multi-core computer.
